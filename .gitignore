@@ -1,0 +1,21 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Secrets & local state
+.env
+*.db
+*.sqlite
+*.sqlite3
+.agents/skills/nse-bse-hybrid-trader/state/
+
+# OS
+.DS_Store
+Thumbs.db
+
